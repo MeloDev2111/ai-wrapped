@@ -3,6 +3,7 @@ import {AbsoluteFill} from 'remotion';
 import {Big, Grain, Label, Mark} from './components/ui';
 import {TokenField} from './components/TokenField';
 import {Cover} from './components/Cover';
+import {PersonaCover} from './components/PersonaCover';
 import {strings} from './i18n';
 import {childLine, modelName, topicName} from './scenes/scenes';
 import {accents, display, fmt, fmtDate, INK, mono, PAPER, palettes, type Palette} from './theme';
@@ -177,15 +178,7 @@ export const CardPersona: React.FC<P> = ({d}) => {
   return (
     <Card accent={a} palette={palettes.aqua} seed={53} band={10} year={d.year}>
       <div style={{...col, paddingTop: 90}}>
-        <div style={{width: 936, height: 560, borderRadius: 24, overflow: 'hidden', position: 'relative', background: '#000'}}>
-          <TokenField palette={palettes.prism} width={936} height={560} seed={d.totals.prompts} cell={22} fade={0} intensity={1.4} />
-          <div style={{position: 'absolute', inset: 0, ...col, justifyContent: 'flex-end', padding: 44, background: 'linear-gradient(transparent 30%, #000d)'}}>
-            <Label size={28}>{t.personaKicker}</Label>
-            <Big color={PAPER} size={100} style={{marginTop: 8}}>
-              {i.persona.title}
-            </Big>
-          </div>
-        </div>
+        <PersonaCover title={i.persona.title} kicker={t.personaKicker} year={d.year} width={936} height={560} color={a} />
         <div style={{fontSize: 36, lineHeight: 1.3, marginTop: 40}}>{i.persona.line}</div>
         <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', rowGap: 34, columnGap: 36, marginTop: 44}}>
           {[

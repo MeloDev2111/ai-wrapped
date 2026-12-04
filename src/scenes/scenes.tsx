@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {Big, CountUp, Label, Mark, Rise, Scene, useIn} from '../components/ui';
 import {Cover} from '../components/Cover';
+import {PersonaCover} from '../components/PersonaCover';
 import {TokenField} from '../components/TokenField';
 import {strings} from '../i18n';
 import {accents, cap, fmt, fmtDate, INK, mono, monthName, PAPER, palettes} from '../theme';
@@ -531,14 +532,8 @@ export const Summary: React.FC<P> = ({d}) => {
     <Scene accent={a} palette={palettes.prism} seed={61} fieldHeight={900} intensity={burst} year={d.year}>
       <div style={{...col, paddingTop: 120}}>
         <Rise delay={0}>
-          <div style={{width: 640, height: 640, margin: '0 auto', borderRadius: 24, overflow: 'hidden', position: 'relative', background: '#000', boxShadow: '0 40px 120px #0009'}}>
-            <TokenField palette={palettes.prism} width={640} height={640} seed={d.totals.prompts} cell={20} fade={0} intensity={1.4} />
-            <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', padding: 40, background: 'linear-gradient(transparent 40%, #000c)'}}>
-              <Label size={28}>{t.personaKicker}</Label>
-              <Big color={PAPER} size={78} style={{marginTop: 8}}>
-                {i?.persona.title}
-              </Big>
-            </div>
+          <div style={{display: 'flex', justifyContent: 'center'}}>
+            <PersonaCover title={i?.persona.title ?? 'AI Wrapped'} kicker={t.personaKicker} year={d.year} width={640} height={640} />
           </div>
         </Rise>
         <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', columnGap: 40, marginTop: 90}}>
