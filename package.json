@@ -1,0 +1,30 @@
+{
+  "name": "ai-wrapped",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node --no-warnings extractor/extract.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts AIWrapped out/ai-wrapped.mp4",
+    "stills": "node scripts/stills.mjs",
+    "render:light": "remotion ffmpeg -y -loglevel error -i out/ai-wrapped.mp4 -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -c:a copy out/ai-wrapped-liviano.mp4",
+    "share-kit": "node scripts/share-kit.mjs",
+    "build": "npm run render && npm run render:light && npm run stills && npm run share-kit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

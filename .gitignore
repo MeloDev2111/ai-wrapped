@@ -1,0 +1,13 @@
+node_modules/
+out/
+.private/
+data/wrapped.json
+public/music/
+public/covers/
+
+# Configuración local y secretos
+.claude/settings.local.json
+.env*
+*.log
+.DS_Store
+Thumbs.db
