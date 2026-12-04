@@ -9,6 +9,7 @@ Un video vertical y tarjetas para compartir, generados a partir de tu historial 
 ![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3?logo=remotion&logoColor=white)
 ![Node](https://img.shields.io/badge/Node-22.13%2B-339933?logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![License](https://img.shields.io/badge/license-MIT-F4EFE6)
 ![Privacidad](https://img.shields.io/badge/an%C3%A1lisis-100%25%20local-CDF54A)
 
 <img src="docs/showcase/teaser.gif" width="300" alt="Teaser de AI Wrapped: prompts enviados, top de proyectos, temas, frase del año y personalidad de IA" />
@@ -143,3 +144,7 @@ Todo se ajusta en `data/wrapped.json`. La skill te guía, pero también puedes e
 ## 🎵 Música
 
 Usa solo canciones que tengas derecho a usar, como las tuyas o canciones libres. Si quieres una canción comercial, agrégala tú en la app donde publiques.
+
+## 📄 Licencia
+
+[MIT](LICENSE) para el código de este proyecto. Remotion tiene su [propia licencia](https://www.remotion.dev/license).
