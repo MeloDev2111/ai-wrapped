@@ -22,6 +22,7 @@ const lines = [
   '',
   `- Video 9:16, máxima calidad: \`out/ai-wrapped.mp4\``,
   `- Video 9:16, liviano (mismo contenido, < 30 MB): \`out/ai-wrapped-liviano.mp4\``,
+  `- Teaser de 15 s: \`out/ai-wrapped-teaser.mp4\``,
   `- Tarjetas 4:5 para feed o grupos: ${list('images/feed-4x5').map((f) => `\`out/images/feed-4x5/${f}\``).join(', ') || '(ejecuta `npm run stills`)'}`,
   `- Historias 9:16 sueltas: \`out/images/stories-9x16/\` (${list('images/stories-9x16').length} imágenes)`,
   '',

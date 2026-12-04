@@ -11,6 +11,7 @@ Todo se analiza **en el equipo de la persona**. Lo único que sale es `data/wrap
 
 - Necesita Node 22.13 o superior (usa `node:sqlite`). Si no está, pide que lo instalen y detente.
 - Si falta `node_modules`, ejecuta `npm install`.
+- Para probar sin datos propios: `npm run demo` copia `data/wrapped.example.json` (ficticio) a `data/wrapped.json` sin sobrescribir nada.
 
 ## 2. Extraer las estadísticas (local)
 
@@ -112,6 +113,7 @@ No renderices hasta que la persona lo apruebe.
 ```bash
 npm run build     # todo lo de abajo, en orden
 npm run render        # out/ai-wrapped.mp4 (1080×1920, ~85 s, máxima calidad)
+npm run teaser        # out/ai-wrapped-teaser.mp4: 15 s con los mejores momentos y la primera canción
 npm run render:light  # out/ai-wrapped-liviano.mp4: mismo video y mismo audio, imagen más comprimida (< 30 MB, para enviar por chat)
 npm run stills        # out/images/stories-9x16/*.png (una por historia, 9:16) y out/images/feed-4x5/*.png (4 tarjetas 4:5)
 npm run share-kit     # out/share-kit.md: datos publicables, archivos y texto alternativo, para redactar un post

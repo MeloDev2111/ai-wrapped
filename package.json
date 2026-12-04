@@ -10,7 +10,9 @@
     "stills": "node scripts/stills.mjs",
     "render:light": "remotion ffmpeg -y -loglevel error -i out/ai-wrapped.mp4 -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -c:a copy out/ai-wrapped-liviano.mp4",
     "share-kit": "node scripts/share-kit.mjs",
-    "build": "npm run render && npm run render:light && npm run stills && npm run share-kit"
+    "build": "npm run render && npm run render:light && npm run teaser && npm run stills && npm run share-kit",
+    "teaser": "remotion render src/index.ts Teaser out/ai-wrapped-teaser.mp4",
+    "demo": "node -e \"const f=require('fs');if(f.existsSync('data/wrapped.json')){console.log('data/wrapped.json ya existe: no lo sobrescribo')}else{f.copyFileSync('data/wrapped.example.json','data/wrapped.json');console.log('✓ datos de ejemplo en data/wrapped.json')}\""
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",

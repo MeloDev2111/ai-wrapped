@@ -4,6 +4,7 @@ import data from '../data/wrapped.json';
 import {Main, TRANSITION, totalFrames} from './Main';
 import {activeScenes} from './scenes/scenes';
 import {CARDS} from './cards';
+import {Teaser, teaserFrames} from './Teaser';
 import type {WrappedData} from './types';
 
 const d = data as unknown as WrappedData;
@@ -20,6 +21,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{d}}
       calculateMetadata={({props}) => ({durationInFrames: totalFrames(props.d)})}
     />
+    <Composition id="Teaser" component={Teaser} durationInFrames={teaserFrames(d)} fps={30} width={1080} height={1920} defaultProps={{d}} />
     {/* Cada historia por separado: sirve para exportar imágenes (stills) */}
     <Folder name="Historias">
       {activeScenes(d).map((s, i) => (

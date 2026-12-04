@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "year": 2026,
+  "generatedAt": "2026-12-01T12:00:00.000Z",
+  "name": "",
+  "period": {
+    "from": "2026-03-15",
+    "to": "2026-12-04"
+  },
+  "totals": {
+    "prompts": 1420,
+    "conversations": 138,
+    "activeDays": 71,
+    "projects": 12
+  },
+  "sources": [
+    {
+      "id": "antigravity",
+      "label": "Antigravity",
+      "conversations": 92,
+      "prompts": 860,
+      "agentSteps": 18400,
+      "from": "2026-03-15",
+      "to": "2026-11-20"
+    },
+    {
+      "id": "claude-code",
+      "label": "Claude Code",
+      "conversations": 46,
+      "prompts": 560,
+      "from": "2026-11-04",
+      "to": "2026-12-04"
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-03",
+      "antigravity": 46,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-04",
+      "antigravity": 258,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-05",
+      "antigravity": 414,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-06",
+      "antigravity": 31,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-07",
+      "antigravity": 49,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-09",
+      "antigravity": 53,
+      "claudeCode": 0
+    },
+    {
+      "month": "2026-11",
+      "antigravity": 2,
+      "claudeCode": 520
+    },
+    {
+      "month": "2026-12",
+      "antigravity": 0,
+      "claudeCode": 39
+    }
+  ],
+  "peakMonth": {
+    "month": "2026-10",
+    "prompts": 402,
+    "conversations": 1
+  },
+  "hours": [
+    105,
+    59,
+    72,
+    55,
+    29,
+    6,
+    0,
+    0,
+    3,
+    19,
+    34,
+    35,
+    88,
+    71,
+    63,
+    112,
+    115,
+    53,
+    82,
+    121,
+    77,
+    59,
+    180,
+    99
+  ],
+  "peakHour": 22,
+  "weekdays": [
+    187,
+    136,
+    236,
+    207,
+    172,
+    212,
+    233
+  ],
+  "topDay": {
+    "date": "2026-10-18",
+    "prompts": 61
+  },
+  "streak": {
+    "days": 12,
+    "from": "2026-06-03",
+    "to": "2026-06-14"
+  },
+  "projects": [
+    {
+      "name": "Recipe Box",
+      "source": "Antigravity + Claude Code",
+      "prompts": 512,
+      "children": [
+        {
+          "name": "recipe-api",
+          "prompts": 301
+        },
+        {
+          "name": "recipe-web",
+          "prompts": 211
+        }
+      ]
+    },
+    {
+      "name": "Budget Bot",
+      "source": "Claude Code",
+      "prompts": 288,
+      "children": [
+        {
+          "name": "budget-bot",
+          "prompts": 288
+        }
+      ]
+    },
+    {
+      "name": "Pixel Garden",
+      "source": "Antigravity",
+      "prompts": 204,
+      "children": [
+        {
+          "name": "pixel-garden",
+          "prompts": 204
+        }
+      ]
+    },
+    {
+      "name": "Trail Map",
+      "source": "Antigravity",
+      "prompts": 131,
+      "children": [
+        {
+          "name": "trail-map",
+          "prompts": 131
+        }
+      ]
+    },
+    {
+      "name": "Blog",
+      "source": "Claude Code",
+      "prompts": 97,
+      "children": [
+        {
+          "name": "blog",
+          "prompts": 97
+        }
+      ]
+    }
+  ],
+  "moreProjects": [
+    "Habit Tracker",
+    "Dotfiles"
+  ],
+  "groups": [
+    {
+      "name": "Recipe Box",
+      "match": [
+        "**/recipe-*"
+      ]
+    }
+  ],
+  "aliases": {},
+  "marathon": {
+    "title": "Migrating the Recipe API to Postgres",
+    "steps": 964,
+    "prompts": 41,
+    "project": "recipe-api",
+    "date": "2026-08-09",
+    "source": "Antigravity"
+  },
+  "claudeCode": {
+    "tools": [
+      {
+        "name": "Bash",
+        "count": 2049
+      },
+      {
+        "name": "Read",
+        "count": 583
+      },
+      {
+        "name": "Edit",
+        "count": 425
+      },
+      {
+        "name": "Write",
+        "count": 416
+      },
+      {
+        "name": "PowerShell",
+        "count": 274
+      }
+    ],
+    "toolCalls": 4210,
+    "models": [
+      {
+        "name": "claude-opus-5-5",
+        "share": 94
+      },
+      {
+        "name": "claude-sonnet-5-5",
+        "share": 6
+      }
+    ],
+    "outputTokens": 3900000,
+    "linesAdded": 31250,
+    "linesRemoved": 9840,
+    "activeHours": 112,
+    "costUSD": 312,
+    "catchphrase": {
+      "text": "continue",
+      "count": 27
+    },
+    "shortPrompts": 300
+  },
+  "show": {
+    "cost": true
+  },
+  "lang": "en",
+  "soundtrack": [],
+  "insights": {
+    "persona": {
+      "title": "The Night Shipper",
+      "line": "Your best ideas arrive after 10 pm, and they ship before breakfast."
+    },
+    "eras": [
+      {
+        "name": "The Side Project Era",
+        "tool": "Antigravity",
+        "months": "Mar – Aug",
+        "line": "Recipes, budgets and pixel gardens, one weekend at a time."
+      },
+      {
+        "name": "The Ship It Era",
+        "tool": "Claude Code",
+        "months": "Sep – Dec",
+        "line": "Less tinkering, more deploying. Everything got a URL."
+      }
+    ],
+    "topics": [
+      {
+        "name": "Web apps",
+        "detail": "React · APIs · Postgres"
+      },
+      {
+        "name": "Automation",
+        "detail": "Bots · scripts · cron"
+      },
+      {
+        "name": "Game dev",
+        "detail": "Pixel art · Godot"
+      },
+      {
+        "name": "Writing",
+        "detail": "Blog · docs"
+      },
+      {
+        "name": "Maps & data",
+        "detail": "GeoJSON · charts"
+      }
+    ],
+    "catchphrase": {
+      "display": "continue",
+      "line": "You trust the process. And the agent."
+    },
+    "profile": {
+      "style": "Calm and curious",
+      "place": "The couch, 10 pm",
+      "mode": "Ship first, polish later"
+    }
+  },
+  "covers": {}
+}
